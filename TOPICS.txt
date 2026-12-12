@@ -1,0 +1,8 @@
+1990s
+arcade
+browser-game
+puzzle
+retro
+shareware
+html5-canvas
+javascript

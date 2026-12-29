@@ -8,6 +8,9 @@ Dig through six caves, drop boulders on enemies, collect gems and reach the exit
 
 **Play it:** https://gem-burrow-digger.vercel.app
 
+
+![gem-burrow-digger Architecture](docs/architecture.svg)
+
 ## Features
 
 - **Genre-faithful digging** — walk through dirt to clear
